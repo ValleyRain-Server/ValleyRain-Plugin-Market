@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://valleyrain-server.github.io/ValleyRain-Plugin-Market/sitemap.xml
